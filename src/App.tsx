@@ -46,7 +46,7 @@ const pricingZones: PricingZone[] = [
   { id: 'machines 25 bath', label: 'เครื่อง 25/ชม.', promoRate: 20, regularRate: 25 },
   { id: 'machines 30 bath', label: 'เครื่อง 30/ชม.', promoRate: 25, regularRate: 30 },
   { id: 'machines 20 bath', label: 'เครื่อง 20/ชม.', promoRate: 15, regularRate: 20 },
-  { id: 'machines 35 bath', label: 'เครื่อง 35/ชม.', promoRate: 30, regularRate: 35 },
+  { id: 'machines 35 bath', label: 'เครื่อง 35/ชม.', promoRate: 25, regularRate: 35 },
 ];
 
 function currentTime() {
